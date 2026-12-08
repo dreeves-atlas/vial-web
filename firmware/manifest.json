@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-11-13T09:19:39Z",
+  "generated": "2026-12-08T16:04:49Z",
   "changelog_url": "https://xcmkb-docs.gitbook.io/doc/firmware-changelog",
   "boards": [
     {
@@ -173,8 +173,18 @@
       "batch": "",
       "batch_no": 3,
       "batch_label": "Batch 3&4 (Latest)",
-      "latest": "5.11b",
+      "latest": "5.11c",
       "firmware": [
+        {
+          "version": "5.11c",
+          "beta": false,
+          "product": "SoflePLUS2 TPS43 v5.11c",
+          "file": "xcmkb_sofleplus2_tps43-v5.11c.uf2",
+          "size": 220672,
+          "sha256": "8120149861eb0b03e784ebaeb0059dcdb9f383e777a2d93088a7de79c154319e",
+          "date": "2026-12-08",
+          "notes": "Layer indicators now stack: every active layer lights its indicator LEDs, not only the highest one. Where two active layers use the same LED, the higher layer's colour shows; LEDs only the lower layer uses keep its colour. Example: with layer 1 toggled on and layer 3 held, layer 1's indicators stay lit next to layer 3's. With one layer active nothing changes, and Caps Lock still shows over any layer."
+        },
         {
           "version": "5.11b",
           "beta": false,
@@ -217,8 +227,18 @@
       "batch": "",
       "batch_no": 3,
       "batch_label": "Batch 3&4 (Latest)",
-      "latest": "5.11b",
+      "latest": "5.11c",
       "firmware": [
+        {
+          "version": "5.11c",
+          "beta": false,
+          "product": "SoflePLUS2 TPS65 v5.11c",
+          "file": "xcmkb_sofleplus2_tps65-v5.11c.uf2",
+          "size": 215040,
+          "sha256": "aaf5d6d93b00fa7b93b9908100017e07c88765b48204bcd25b49c2e36f7c7ae8",
+          "date": "2026-12-08",
+          "notes": "Layer indicators now stack: every active layer lights its indicator LEDs, not only the highest one. Where two active layers use the same LED, the higher layer's colour shows; LEDs only the lower layer uses keep its colour. Example: with layer 1 toggled on and layer 3 held, layer 1's indicators stay lit next to layer 3's. With one layer active nothing changes, and Caps Lock still shows over any layer."
+        },
         {
           "version": "5.11b",
           "beta": false,
@@ -261,8 +281,18 @@
       "batch": "",
       "batch_no": 3,
       "batch_label": "Batch 3&4 (Latest)",
-      "latest": "5.11hb",
+      "latest": "5.11hc",
       "firmware": [
+        {
+          "version": "5.11hc",
+          "beta": false,
+          "product": "SoflePLUS2 TPS65 Horizontal v5.11hc",
+          "file": "xcmkb_sofleplus2_tps65h-v5.11hc.uf2",
+          "size": 215040,
+          "sha256": "de98a6ef3ef9c29d7a37119ce368f2ac59e60066d4f6758359e1e6030c2c23f6",
+          "date": "2026-12-08",
+          "notes": "Layer indicators now stack: every active layer lights its indicator LEDs, not only the highest one. Where two active layers use the same LED, the higher layer's colour shows; LEDs only the lower layer uses keep its colour. Example: with layer 1 toggled on and layer 3 held, layer 1's indicators stay lit next to layer 3's. With one layer active nothing changes, and Caps Lock still shows over any layer."
+        },
         {
           "version": "5.11hb",
           "beta": false,
@@ -305,8 +335,18 @@
       "batch": "2025",
       "batch_no": 11,
       "batch_label": "CornePLUS2 (2025, no disc)",
-      "latest": "5.11b",
+      "latest": "5.11c",
       "firmware": [
+        {
+          "version": "5.11c",
+          "beta": false,
+          "product": "CornePLUS2 (2025) TPS43 v5.11c",
+          "file": "xcmkb_corneplus2_classic2025-v5.11c.uf2",
+          "size": 212480,
+          "sha256": "f2c58914dab20db73358c1b6a01f7387b4eb2bf37f519720803d1871e3a563b9",
+          "date": "2026-12-08",
+          "notes": "Layer indicators now stack: every active layer lights its indicator LEDs, not only the highest one. Where two active layers use the same LED, the higher layer's colour shows; LEDs only the lower layer uses keep its colour. Example: with layer 1 toggled on and layer 3 held, layer 1's indicators stay lit next to layer 3's. With one layer active nothing changes, and Caps Lock still shows over any layer."
+        },
         {
           "version": "5.11b",
           "beta": false,
@@ -339,8 +379,18 @@
       "batch": "",
       "batch_no": 12,
       "batch_label": "CornePLUS2 (current, with disc)",
-      "latest": "5.11b",
+      "latest": "5.11c",
       "firmware": [
+        {
+          "version": "5.11c",
+          "beta": false,
+          "product": "CornePLUS2 TPS43 v5.11c",
+          "file": "xcmkb_corneplus2_disc-v5.11c.uf2",
+          "size": 212992,
+          "sha256": "a2e4ad9c6eafbde57708cc9b7785fb0a4f1788d8084fb1a39bfdcff4e7b60cad",
+          "date": "2026-12-08",
+          "notes": "Layer indicators now stack: every active layer lights its indicator LEDs, not only the highest one. Where two active layers use the same LED, the higher layer's colour shows; LEDs only the lower layer uses keep its colour. Example: with layer 1 toggled on and layer 3 held, layer 1's indicators stay lit next to layer 3's. With one layer active nothing changes, and Caps Lock still shows over any layer."
+        },
         {
           "version": "5.11b",
           "beta": false,
