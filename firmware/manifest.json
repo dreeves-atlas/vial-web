@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-08T17:41:35Z",
+  "generated": "2026-12-08T21:10:32Z",
   "changelog_url": "https://xcmkb-docs.gitbook.io/doc/firmware-changelog",
   "boards": [
     {
@@ -173,8 +173,18 @@
       "batch": "",
       "batch_no": 3,
       "batch_label": "Batch 3&4 (Latest)",
-      "latest": "5.11d",
+      "latest": "5.11e",
       "firmware": [
+        {
+          "version": "5.11e",
+          "beta": false,
+          "product": "SoflePLUS2 TPS43 v5.11e",
+          "file": "xcmkb_sofleplus2_tps43-v5.11e.uf2",
+          "size": 221696,
+          "sha256": "f781725e5476bac5e9f3a87421cf90eaf64bb3169c05619fdad733ad55d70fbf",
+          "date": "2026-12-08",
+          "notes": "Transparent keys show the base layer: while a layer indicator is on, keys that are transparent (KC_TRNS) on the active layer keep the base layer's lighting (the running RGB effect, or your per-key colours in Direct Control) instead of going dark. Keys the active layer defines still go dark unless they are indicators. Replaces the v5.11d change, which only worked in Direct Control. Includes the stacked layer indicators from v5.11c."
+        },
         {
           "version": "5.11d",
           "beta": false,
@@ -237,8 +247,18 @@
       "batch": "",
       "batch_no": 3,
       "batch_label": "Batch 3&4 (Latest)",
-      "latest": "5.11d",
+      "latest": "5.11e",
       "firmware": [
+        {
+          "version": "5.11e",
+          "beta": false,
+          "product": "SoflePLUS2 TPS65 v5.11e",
+          "file": "xcmkb_sofleplus2_tps65-v5.11e.uf2",
+          "size": 215552,
+          "sha256": "8eb5d2f5cb1da854c44a10be0bb728edef0f3a5c9a705e70c558247e2d730b6c",
+          "date": "2026-12-08",
+          "notes": "Transparent keys show the base layer: while a layer indicator is on, keys that are transparent (KC_TRNS) on the active layer keep the base layer's lighting (the running RGB effect, or your per-key colours in Direct Control) instead of going dark. Keys the active layer defines still go dark unless they are indicators. Replaces the v5.11d change, which only worked in Direct Control. Includes the stacked layer indicators from v5.11c."
+        },
         {
           "version": "5.11d",
           "beta": false,
@@ -301,8 +321,18 @@
       "batch": "",
       "batch_no": 3,
       "batch_label": "Batch 3&4 (Latest)",
-      "latest": "5.11hd",
+      "latest": "5.11he",
       "firmware": [
+        {
+          "version": "5.11he",
+          "beta": false,
+          "product": "SoflePLUS2 TPS65 Horizontal v5.11he",
+          "file": "xcmkb_sofleplus2_tps65h-v5.11he.uf2",
+          "size": 215552,
+          "sha256": "2d13244de6232fd190c7ae4ec3c603e8abfabe822dca77eec55da2f0523e0998",
+          "date": "2026-12-08",
+          "notes": "Transparent keys show the base layer: while a layer indicator is on, keys that are transparent (KC_TRNS) on the active layer keep the base layer's lighting (the running RGB effect, or your per-key colours in Direct Control) instead of going dark. Keys the active layer defines still go dark unless they are indicators. Replaces the v5.11d change, which only worked in Direct Control. Includes the stacked layer indicators from v5.11c."
+        },
         {
           "version": "5.11hd",
           "beta": false,
@@ -365,8 +395,18 @@
       "batch": "2025",
       "batch_no": 11,
       "batch_label": "CornePLUS2 (2025, no disc)",
-      "latest": "5.11d",
+      "latest": "5.11e",
       "firmware": [
+        {
+          "version": "5.11e",
+          "beta": false,
+          "product": "CornePLUS2 (2025) TPS43 v5.11e",
+          "file": "xcmkb_corneplus2_classic2025-v5.11e.uf2",
+          "size": 212992,
+          "sha256": "d5d7ce12911c99398fe491a9a51869e4661a46e8b74a55ad1fadafd1594580b6",
+          "date": "2026-12-08",
+          "notes": "Transparent keys show the base layer: while a layer indicator is on, keys that are transparent (KC_TRNS) on the active layer keep the base layer's lighting (the running RGB effect, or your per-key colours in Direct Control) instead of going dark. Keys the active layer defines still go dark unless they are indicators. Replaces the v5.11d change, which only worked in Direct Control. Includes the stacked layer indicators from v5.11c."
+        },
         {
           "version": "5.11d",
           "beta": false,
@@ -419,8 +459,18 @@
       "batch": "",
       "batch_no": 12,
       "batch_label": "CornePLUS2 (current, with disc)",
-      "latest": "5.11d",
+      "latest": "5.11e",
       "firmware": [
+        {
+          "version": "5.11e",
+          "beta": false,
+          "product": "CornePLUS2 TPS43 v5.11e",
+          "file": "xcmkb_corneplus2_disc-v5.11e.uf2",
+          "size": 214016,
+          "sha256": "f41aacd6cb223cd33faf6e177576e2117df5e1874baf1d24e6ddb9a348d55743",
+          "date": "2026-12-08",
+          "notes": "Transparent keys show the base layer: while a layer indicator is on, keys that are transparent (KC_TRNS) on the active layer keep the base layer's lighting (the running RGB effect, or your per-key colours in Direct Control) instead of going dark. Keys the active layer defines still go dark unless they are indicators. Replaces the v5.11d change, which only worked in Direct Control. Includes the stacked layer indicators from v5.11c."
+        },
         {
           "version": "5.11d",
           "beta": false,
