@@ -34,8 +34,15 @@ vial-kb/vial-web). Never do anything that changes the original or its upstream:
   original product. Leave them as they are unless asked to change them.
 
 Branches: `xcmkb` is the working branch. CI builds on every push and deploys `xcmkb` to **this
-fork's** GitHub Pages (not enabled yet; the workflow turns it on at the first deploy). `main` mirrors
-upstream vial-kb/vial-web — do not commit to it.
+fork's** GitHub Pages, https://dreeves-atlas.github.io/vial-web/ (source: GitHub Actions; the repo is
+public because the free plan has no Pages for private repos). `main` mirrors upstream
+vial-kb/vial-web — do not commit to it.
+
+The repo is public: commit as `dreeves-atlas <296883861+dreeves-atlas@users.noreply.github.com>`
+(set in this clone's git config), never a work email.
+
+The firmware source is `dreeves-atlas/vial-qmk` (private; local `../vial-qmk-dreeves-atlas`). New
+`.uf2` files for `firmware/` are built there.
 
 ## Rules for code in `vialgui/python/`
 
