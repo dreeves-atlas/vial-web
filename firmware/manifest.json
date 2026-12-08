@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-08T16:04:49Z",
+  "generated": "2026-12-08T17:41:35Z",
   "changelog_url": "https://xcmkb-docs.gitbook.io/doc/firmware-changelog",
   "boards": [
     {
@@ -173,8 +173,18 @@
       "batch": "",
       "batch_no": 3,
       "batch_label": "Batch 3&4 (Latest)",
-      "latest": "5.11c",
+      "latest": "5.11d",
       "firmware": [
+        {
+          "version": "5.11d",
+          "beta": false,
+          "product": "SoflePLUS2 TPS43 v5.11d",
+          "file": "xcmkb_sofleplus2_tps43-v5.11d.uf2",
+          "size": 220672,
+          "sha256": "a103e5d4c0e728630c52937814dc4259cf14a5662b18a010498b294fca815e57",
+          "date": "2026-12-08",
+          "notes": "Direct Control colours now show through indicators: with the Direct Control effect (your own per-key colours), LEDs that no active layer indicator or Caps Lock uses keep their base colour instead of going dark. Indicator LEDs still show their colour on top. With any other effect nothing changes: the other LEDs still go dark so the indicators stand out. Includes the stacked layer indicators from v5.11c."
+        },
         {
           "version": "5.11c",
           "beta": false,
@@ -227,8 +237,18 @@
       "batch": "",
       "batch_no": 3,
       "batch_label": "Batch 3&4 (Latest)",
-      "latest": "5.11c",
+      "latest": "5.11d",
       "firmware": [
+        {
+          "version": "5.11d",
+          "beta": false,
+          "product": "SoflePLUS2 TPS65 v5.11d",
+          "file": "xcmkb_sofleplus2_tps65-v5.11d.uf2",
+          "size": 215040,
+          "sha256": "034cbe5dba80a14fac38c976b5c14e9a4b5cb27f233c6d239c9fa066a14b051f",
+          "date": "2026-12-08",
+          "notes": "Direct Control colours now show through indicators: with the Direct Control effect (your own per-key colours), LEDs that no active layer indicator or Caps Lock uses keep their base colour instead of going dark. Indicator LEDs still show their colour on top. With any other effect nothing changes: the other LEDs still go dark so the indicators stand out. Includes the stacked layer indicators from v5.11c."
+        },
         {
           "version": "5.11c",
           "beta": false,
@@ -281,8 +301,18 @@
       "batch": "",
       "batch_no": 3,
       "batch_label": "Batch 3&4 (Latest)",
-      "latest": "5.11hc",
+      "latest": "5.11hd",
       "firmware": [
+        {
+          "version": "5.11hd",
+          "beta": false,
+          "product": "SoflePLUS2 TPS65 Horizontal v5.11hd",
+          "file": "xcmkb_sofleplus2_tps65h-v5.11hd.uf2",
+          "size": 215040,
+          "sha256": "24ab0d0427974c0f98314f275edba678256c4c87d1e352657883478383dc1fcd",
+          "date": "2026-12-08",
+          "notes": "Direct Control colours now show through indicators: with the Direct Control effect (your own per-key colours), LEDs that no active layer indicator or Caps Lock uses keep their base colour instead of going dark. Indicator LEDs still show their colour on top. With any other effect nothing changes: the other LEDs still go dark so the indicators stand out. Includes the stacked layer indicators from v5.11c."
+        },
         {
           "version": "5.11hc",
           "beta": false,
@@ -335,8 +365,18 @@
       "batch": "2025",
       "batch_no": 11,
       "batch_label": "CornePLUS2 (2025, no disc)",
-      "latest": "5.11c",
+      "latest": "5.11d",
       "firmware": [
+        {
+          "version": "5.11d",
+          "beta": false,
+          "product": "CornePLUS2 (2025) TPS43 v5.11d",
+          "file": "xcmkb_corneplus2_classic2025-v5.11d.uf2",
+          "size": 212480,
+          "sha256": "16b2750994c6c31e398f979152d48c843ff66f1498994911707dc5ee87912b96",
+          "date": "2026-12-08",
+          "notes": "Direct Control colours now show through indicators: with the Direct Control effect (your own per-key colours), LEDs that no active layer indicator or Caps Lock uses keep their base colour instead of going dark. Indicator LEDs still show their colour on top. With any other effect nothing changes: the other LEDs still go dark so the indicators stand out. Includes the stacked layer indicators from v5.11c."
+        },
         {
           "version": "5.11c",
           "beta": false,
@@ -379,8 +419,18 @@
       "batch": "",
       "batch_no": 12,
       "batch_label": "CornePLUS2 (current, with disc)",
-      "latest": "5.11c",
+      "latest": "5.11d",
       "firmware": [
+        {
+          "version": "5.11d",
+          "beta": false,
+          "product": "CornePLUS2 TPS43 v5.11d",
+          "file": "xcmkb_corneplus2_disc-v5.11d.uf2",
+          "size": 212992,
+          "sha256": "beb67a3905ecaafa581bb3118f97c61c239c10ef393ed5565e2d11d342b94237",
+          "date": "2026-12-08",
+          "notes": "Direct Control colours now show through indicators: with the Direct Control effect (your own per-key colours), LEDs that no active layer indicator or Caps Lock uses keep their base colour instead of going dark. Indicator LEDs still show their colour on top. With any other effect nothing changes: the other LEDs still go dark so the indicators stand out. Includes the stacked layer indicators from v5.11c."
+        },
         {
           "version": "5.11c",
           "beta": false,
